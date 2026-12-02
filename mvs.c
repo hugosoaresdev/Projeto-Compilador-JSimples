@@ -84,7 +84,7 @@ enum codinst
  *--------------------------------------------------------*/
 struct prog
 {
-    int r, i, o;
+    int r, i,  o;
 } P[500]; /* Regiao do Programa */
 int
     L[50]; /* Posicao dos rotulos */

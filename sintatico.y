@@ -70,6 +70,7 @@ programa
          {
         
          }
+      funcoes
       T_INICIO lista_comandos T_FIM
          {
             int conta = desempilha('c');
